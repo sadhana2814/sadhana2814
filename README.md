@@ -1,16 +1,34 @@
-## Hi there 👋
+Hi, I'm Sadhana Yadav 👋
 
-<!--
-**sadhana2814/sadhana2814** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BSc IT Graduate | Aspiring Web Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a BSc IT graduate interested in web development. I enjoy learning new technologies and building practical projects.
+
+💻 Skills
+
+- HTML
+- CSS
+- JavaScript
+- Git
+- GitHub
+
+🚀 My Projects
+
+- Recipe Finder
+- Currency Converter
+- Tic Tac Toe
+- Employee Management Dashboard
+- Product Explorer
+
+📚 Currently Learning
+
+- Git & GitHub
+- Full Stack Development
+
+🎯 Career Goal
+
+To grow as a developer by building projects, improving my technical skills, and gaining real-world experience.
+
+Thanks for visiting my profile! 😊
