@@ -16,11 +16,22 @@ I'm a BSc IT graduate interested in web development. I enjoy learning new techno
 
 🚀 My Projects
 
-- Recipe Finder
-- Currency Converter
-- Tic Tac Toe
-- Employee Management Dashboard
-- Product Explorer
+1. Recipe Finder
+
+- Search recipes
+- View recipe details
+- Add recipes to favourites
+- Technologies: HTML, CSS, JavaScript
+
+[View Project](https://github.com/sadhana2814/RecipeFinder)
+
+2. Currency Converter
+
+- Convert currencies
+- Fetch exchange rates using API
+- Technologies: HTML, CSS, JavaScript
+
+[View Project](https://github.com/sadhana2814/CurrencyConverter)
 
 📚 Currently Learning
 
